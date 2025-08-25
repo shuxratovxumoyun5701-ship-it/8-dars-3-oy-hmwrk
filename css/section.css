@@ -1,0 +1,70 @@
+.box1 {
+    width: 400PX;
+    height: 462px;
+    border-radius: 10px;
+    background-color: black;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+
+
+    &:hover {
+        background-color: #F57520;
+        transition: 400ms all ease;
+    }
+}
+
+section {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.text {
+    font-size: 64px;
+    text-align: center;
+    padding-top: 59px;
+    background-color: gray;
+}
+
+main {
+    background-color: gray;
+}
+
+.text-p2 {
+    width: 350px;
+    color: white;
+    font-size: 18px;
+ 
+
+    &:hover {
+        color: black;
+    }
+}
+
+.box1 img {
+    border-radius: 10px;
+}
+
+.text-p1 {
+    color: white;
+    font-size: 18px;
+
+    &:hover {
+        color: black;
+    }
+}
+
+.text-box {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.text-box p {
+    padding-left: 30px;
+}

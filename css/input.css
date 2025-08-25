@@ -1,0 +1,88 @@
+.input-text {
+    font-size: 40px;
+    width: 620px;
+    height: 98px;
+    top: 52px;
+    color: white;
+    position: absolute;
+    top: 2140px;
+    left: 300px;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 636px;
+    padding-top: 250px;
+    padding-left: 130px;
+}
+
+.Dad-box {
+    width: 100%;
+    height: 646px;
+    background-color: #F57520;
+}
+
+.small-input {
+    width: 333px;
+    height: 46px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border: none;
+    font-size: 16px;
+}
+
+.box-input {
+    width: 730px;
+    height: 384px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.big-input {
+    width: 700px;
+    height: 154px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border: none;
+    font-size: 16px;
+}
+
+.input-btn {
+    width: 700px;
+    height: 52px;
+    border-radius: 10px;
+    padding-top: 16px;
+    padding-right: 80px;
+    padding-bottom: 16px;
+    padding-left: 80px;
+    border: none;
+    background-color: white;
+    font-size: 17px;
+    color: #F57520;
+}
+
+.box-small-input {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 130px;
+    width: 700px;
+    gap: 16px;
+    align-items: center;
+}
+
+.input-img {
+    position: absolute;
+    left: 1000px;
+    top: 2072px;
+}
